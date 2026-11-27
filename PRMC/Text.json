@@ -1,0 +1,37 @@
+{
+ "v": 1,
+ "present": {
+  "v": 1,
+  "rows": {}
+ },
+ "news": {
+  "v": 1,
+  "items": [
+   {
+    "image": 1,
+    "title": {
+     "ja": "オリジナル3Dモデル「エク」公開中",
+     "en": "Original 3D Model Eku is available.",
+     "ko": "",
+     "zhHans": "",
+     "zhHant": "",
+     "de": "",
+     "fr": "",
+     "es": "",
+     "it": ""
+    },
+    "content": {
+     "ja": "いつも EKU CHAN CAFE をお楽しみいただき、\n誠にありがとうございます。\n\n現在、sep-neko-yaの新作アバターとなる、\nオリジナル3Dモデル「エク - Eku」を頒布しております。\nVRChat向けセットアップ済みの、\n様々な用途に利用できる3Dモデルです。\n\n下記BOOTHで購入 (ダウンロード) 可能です。\nhttps://septem47.booth.pm/\n\n引き続き、EKU CHAN CAFE および\nホノカ、シアン、エクをよろしくお願いいたします。",
+     "en": "Thank you for playing EKU CHAN CAFE.\n\nWe are currently distributing our original 3D model “Eku,” which will serve as our organization's new avatar.\nThis 3D model is pre-set up for VRChat and can be used for various purposes.\n\nIt is available for purchase (download) at the following website.\nhttps://septem47.booth.pm/items/",
+     "ko": "",
+     "zhHans": "",
+     "zhHant": "",
+     "de": "",
+     "fr": "",
+     "es": "",
+     "it": ""
+    }
+   }
+  ]
+ }
+}
