@@ -11,7 +11,7 @@
     "image": 1,
     "title": {
      "ja": "ベータテストのご案内",
-     "en": "",
+     "en": "About the Beta Test",
      "ko": "",
      "zhHans": "",
      "zhHant": "",
@@ -22,7 +22,7 @@
     },
     "content": {
      "ja": "ここは、新作ゲームワールド「EKU CHAN CAFE」の\n公開前ベータテストを目的としたものです。\n\n■ ベータテスト期間\n12/4 (金) - 12/8 (火) ごろ\n* 予告なく短縮 / 延長される場合があります。\n\n■ Discordサーバ\n本ワールドの不具合・ご意見・ご要望は、\n画像のコードから入れるDiscordサーバにご投稿ください。\nURL: https://discord.gg/vTPbNeJChb\n* 日本語のみの対応となります。\n\n■ 注意事項\n・ベータテスト期間中、下記の機能は動きません。\n　・ショップ → ワールドタブでの課金\n　・アバター購入ボタン\n・ワールド公開時にベータテストのセーブデータは削除されます。\n・本ワールドはFriend+等でインスタンスを立てても構いません。\n・Xなどに感想をご投稿の際は「#EkuChanCafeBeta」をお使いください。\n\n■ シークレットコード\n設定 → シークレットコード入力画面にて\n「BETASUPPORT」を入れていただくと、\nクリスタル x300 が入手可能です。\n* 有効期限は 12/8 23:59 [JST] までです。\n\n以上となります。\n何卒よろしくお願いいたします。",
-     "en": "",
+     "en": "This is a pre-release beta test of\nthe new game world \"EKU CHAN CAFE\".\n\n■ Beta test period\nAround Dec 4 (Fri) - Dec 8 (Tue)\n* It may be shortened or extended without notice.\n\n■ Discord server\nPlease post bugs, feedback and requests on our Discord server.\nYou can join it with the code in the image.\nURL: https://discord.gg/vTPbNeJChb\n* Support is available in Japanese only.\n\n■ Notes\n・These features do not work during the beta test:\n   ・Purchases in Shop → World tab\n   ・Avatar purchase buttons\n・Beta test save data will be deleted when the world is released.\n・You are free to open Friends+ or other instances of this world.\n・When posting about it on X etc., please use \"#EkuChanCafeBeta\".\n\n■ Secret Code\nEnter \"BETASUPPORT\" in Settings → Secret Code\nto receive Crystal x300.\n* Valid until Dec 8, 23:59 [JST].\n\nThank you for your cooperation.",
      "ko": "",
      "zhHans": "",
      "zhHant": "",
